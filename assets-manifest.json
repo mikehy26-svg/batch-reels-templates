@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "version": "2026.12.13-2",
+  "version": "2026.12.13-3",
   "updated": "2026-12-13",
   "encoding": "each dat = base64( XOR-0x5A( UTF-8 JSON ) ), same as templates.dat; asset.data = base64 PNG",
   "parts": [
@@ -1415,9 +1415,12 @@
       "released": "2026-12-13",
       "ai": true,
       "mime": "image/png",
-      "size": 3595,
-      "md5": "4ad5021ce5e2d7d4f45bb490158fe3e6",
-      "dat": "assets-divider.dat"
+      "size": 33789,
+      "md5": "823332441b4e03fb4fcfbe2c8c9d2f8b",
+      "dat": "assets-divider.dat",
+      "w": 1400,
+      "h": 520,
+      "previewBg": "#263442"
     },
     {
       "id": "divider-02",
@@ -1429,9 +1432,12 @@
       "released": "2026-12-13",
       "ai": true,
       "mime": "image/png",
-      "size": 3289,
-      "md5": "e7f894ada84a868b537bd8cadf1edd52",
-      "dat": "assets-divider.dat"
+      "size": 45442,
+      "md5": "dff5d170480e931b3656163f3f5bdaa6",
+      "dat": "assets-divider.dat",
+      "w": 1400,
+      "h": 520,
+      "previewBg": "#263442"
     },
     {
       "id": "divider-03",
@@ -1443,9 +1449,12 @@
       "released": "2026-12-13",
       "ai": true,
       "mime": "image/png",
-      "size": 2166,
-      "md5": "29d1da5918d36ce05c842e60190a78c9",
-      "dat": "assets-divider.dat"
+      "size": 7884,
+      "md5": "c539657d0570162aefc1ef26194ab43c",
+      "dat": "assets-divider.dat",
+      "w": 1400,
+      "h": 520,
+      "previewBg": "#263442"
     },
     {
       "id": "divider-04",
@@ -1457,9 +1466,12 @@
       "released": "2026-12-13",
       "ai": true,
       "mime": "image/png",
-      "size": 2334,
-      "md5": "4eec13de1b123c6f0b5ef93126bcd7f6",
-      "dat": "assets-divider.dat"
+      "size": 12203,
+      "md5": "e0ba6f9f3d8fa87446adf722957e187a",
+      "dat": "assets-divider.dat",
+      "w": 1400,
+      "h": 520,
+      "previewBg": "#263442"
     },
     {
       "id": "divider-05",
@@ -1471,9 +1483,12 @@
       "released": "2026-12-13",
       "ai": true,
       "mime": "image/png",
-      "size": 3140,
-      "md5": "40237b5e0394e1861824b275c8518580",
-      "dat": "assets-divider.dat"
+      "size": 24819,
+      "md5": "7fcf22ea7d55316fbca7e95693fc47d2",
+      "dat": "assets-divider.dat",
+      "w": 1400,
+      "h": 520,
+      "previewBg": "#263442"
     },
     {
       "id": "divider-06",
@@ -1485,9 +1500,12 @@
       "released": "2026-12-13",
       "ai": true,
       "mime": "image/png",
-      "size": 3424,
-      "md5": "fc53dc1a62093809b90d29631d6fbf44",
-      "dat": "assets-divider.dat"
+      "size": 29676,
+      "md5": "8ff1e28f8e0058bdec881a2ba0076596",
+      "dat": "assets-divider.dat",
+      "w": 1400,
+      "h": 520,
+      "previewBg": "#263442"
     },
     {
       "id": "divider-07",
@@ -1499,9 +1517,12 @@
       "released": "2026-12-13",
       "ai": true,
       "mime": "image/png",
-      "size": 2694,
-      "md5": "c0be42d0bc68924f4efac8ea53ae11de",
-      "dat": "assets-divider.dat"
+      "size": 26740,
+      "md5": "629d227139403b20f38a255fe26198e1",
+      "dat": "assets-divider.dat",
+      "w": 1400,
+      "h": 520,
+      "previewBg": "#263442"
     },
     {
       "id": "divider-08",
@@ -1513,9 +1534,12 @@
       "released": "2026-12-13",
       "ai": true,
       "mime": "image/png",
-      "size": 4393,
-      "md5": "5817cdcee8fa17415cee8c7dddcebd8d",
-      "dat": "assets-divider.dat"
+      "size": 73213,
+      "md5": "4130b8b6a548a8e04b511fdfe6f35973",
+      "dat": "assets-divider.dat",
+      "w": 1400,
+      "h": 520,
+      "previewBg": "#263442"
     },
     {
       "id": "divider-09",
@@ -1527,9 +1551,12 @@
       "released": "2026-12-13",
       "ai": true,
       "mime": "image/png",
-      "size": 2770,
-      "md5": "e97708493576bce2c2ede46d8693726a",
-      "dat": "assets-divider.dat"
+      "size": 23071,
+      "md5": "e53242a6a99c42e994a4d6c182ae864e",
+      "dat": "assets-divider.dat",
+      "w": 1400,
+      "h": 520,
+      "previewBg": "#263442"
     },
     {
       "id": "divider-10",
@@ -1541,9 +1568,12 @@
       "released": "2026-12-13",
       "ai": true,
       "mime": "image/png",
-      "size": 5683,
-      "md5": "44f2f6e08851fa8eb3b4e4398bd93ea0",
-      "dat": "assets-divider.dat"
+      "size": 52661,
+      "md5": "23e719586d9022ad6b5d8f0e973d66a6",
+      "dat": "assets-divider.dat",
+      "w": 1400,
+      "h": 520,
+      "previewBg": "#263442"
     },
     {
       "id": "divider-11",
@@ -1555,9 +1585,12 @@
       "released": "2026-12-13",
       "ai": true,
       "mime": "image/png",
-      "size": 3990,
-      "md5": "db2234a18513d4c3918ab4b8775a7317",
-      "dat": "assets-divider.dat"
+      "size": 40395,
+      "md5": "71be0da324f95e5da217fb6fcd70f964",
+      "dat": "assets-divider.dat",
+      "w": 1400,
+      "h": 520,
+      "previewBg": "#263442"
     },
     {
       "id": "divider-12",
@@ -1569,9 +1602,12 @@
       "released": "2026-12-13",
       "ai": true,
       "mime": "image/png",
-      "size": 3029,
-      "md5": "4e6832425c291a00622a92dbb0c85f02",
-      "dat": "assets-divider.dat"
+      "size": 27938,
+      "md5": "56a69905fd4149766691febd1cb11191",
+      "dat": "assets-divider.dat",
+      "w": 1400,
+      "h": 520,
+      "previewBg": "#263442"
     },
     {
       "id": "divider-13",
@@ -1583,9 +1619,12 @@
       "released": "2026-12-13",
       "ai": true,
       "mime": "image/png",
-      "size": 2403,
-      "md5": "73b330091c3e10d57372acd0e5478e0c",
-      "dat": "assets-divider.dat"
+      "size": 15368,
+      "md5": "d0c25e3bdd2e4b9081c0c139647197fe",
+      "dat": "assets-divider.dat",
+      "w": 1400,
+      "h": 520,
+      "previewBg": "#263442"
     },
     {
       "id": "divider-14",
@@ -1597,9 +1636,12 @@
       "released": "2026-12-13",
       "ai": true,
       "mime": "image/png",
-      "size": 2031,
-      "md5": "29ab289354566744a56e43d40532555e",
-      "dat": "assets-divider.dat"
+      "size": 8274,
+      "md5": "53f6c55354fa9e2b0b8d894545ce3e5b",
+      "dat": "assets-divider.dat",
+      "w": 1400,
+      "h": 520,
+      "previewBg": "#263442"
     },
     {
       "id": "divider-15",
@@ -1611,9 +1653,12 @@
       "released": "2026-12-13",
       "ai": true,
       "mime": "image/png",
-      "size": 2200,
-      "md5": "3a0ffc27403065b0e1001f1d7d016b2b",
-      "dat": "assets-divider.dat"
+      "size": 9813,
+      "md5": "4eb5f377216dd806d6cf16e105ffae03",
+      "dat": "assets-divider.dat",
+      "w": 1400,
+      "h": 520,
+      "previewBg": "#263442"
     },
     {
       "id": "divider-16",
@@ -1625,9 +1670,12 @@
       "released": "2026-12-13",
       "ai": true,
       "mime": "image/png",
-      "size": 3278,
-      "md5": "4360c5aabb1a3a3db7320386e0c52cb2",
-      "dat": "assets-divider.dat"
+      "size": 49027,
+      "md5": "a45431d2bf3a9a88125edb46d326ed16",
+      "dat": "assets-divider.dat",
+      "w": 1400,
+      "h": 520,
+      "previewBg": "#263442"
     },
     {
       "id": "divider-17",
@@ -1639,9 +1687,12 @@
       "released": "2026-12-13",
       "ai": true,
       "mime": "image/png",
-      "size": 2580,
-      "md5": "1331f5859bb758db10c47e0af8cc7a03",
-      "dat": "assets-divider.dat"
+      "size": 26202,
+      "md5": "3e0eef91b2fc8251620ab8618c354527",
+      "dat": "assets-divider.dat",
+      "w": 1400,
+      "h": 520,
+      "previewBg": "#263442"
     },
     {
       "id": "divider-18",
@@ -1653,9 +1704,12 @@
       "released": "2026-12-13",
       "ai": true,
       "mime": "image/png",
-      "size": 2395,
-      "md5": "1cf7a0e2df398547429607819e93d703",
-      "dat": "assets-divider.dat"
+      "size": 16012,
+      "md5": "ae486fe3736b3894ef30b6d86f251640",
+      "dat": "assets-divider.dat",
+      "w": 1400,
+      "h": 520,
+      "previewBg": "#263442"
     },
     {
       "id": "divider-19",
@@ -1667,9 +1721,12 @@
       "released": "2026-12-13",
       "ai": true,
       "mime": "image/png",
-      "size": 2537,
-      "md5": "ed6a79c67e85c2e7cd59207a15622e39",
-      "dat": "assets-divider.dat"
+      "size": 23744,
+      "md5": "1c587ae6fad5593ae896edbede1708f1",
+      "dat": "assets-divider.dat",
+      "w": 1400,
+      "h": 520,
+      "previewBg": "#263442"
     },
     {
       "id": "divider-20",
@@ -1681,9 +1738,12 @@
       "released": "2026-12-13",
       "ai": true,
       "mime": "image/png",
-      "size": 2127,
-      "md5": "c87133a2ebb0be4787a159c308921380",
-      "dat": "assets-divider.dat"
+      "size": 12086,
+      "md5": "41da96f519160ea07a83637593d35fe0",
+      "dat": "assets-divider.dat",
+      "w": 1400,
+      "h": 520,
+      "previewBg": "#263442"
     },
     {
       "id": "divider-21",
@@ -1695,9 +1755,12 @@
       "released": "2026-12-13",
       "ai": true,
       "mime": "image/png",
-      "size": 2388,
-      "md5": "52422272f888d9e5787ebcbbe4f2f2dd",
-      "dat": "assets-divider.dat"
+      "size": 17308,
+      "md5": "a0d7a7b6bc84fbdfb8d32c06c77f6fbb",
+      "dat": "assets-divider.dat",
+      "w": 1400,
+      "h": 520,
+      "previewBg": "#263442"
     },
     {
       "id": "divider-22",
@@ -1709,9 +1772,12 @@
       "released": "2026-12-13",
       "ai": true,
       "mime": "image/png",
-      "size": 2038,
-      "md5": "6f438a995343cc1c01c9147af62a8bc7",
-      "dat": "assets-divider.dat"
+      "size": 9786,
+      "md5": "801c8bf0bd9c1f4be5303739582e9740",
+      "dat": "assets-divider.dat",
+      "w": 1400,
+      "h": 520,
+      "previewBg": "#263442"
     },
     {
       "id": "divider-23",
@@ -1723,9 +1789,12 @@
       "released": "2026-12-13",
       "ai": true,
       "mime": "image/png",
-      "size": 3283,
-      "md5": "b01fdb2a82a5ef1826a18ab392dbccf8",
-      "dat": "assets-divider.dat"
+      "size": 37789,
+      "md5": "690491dbd6016c0d898a4f77b20615aa",
+      "dat": "assets-divider.dat",
+      "w": 1400,
+      "h": 520,
+      "previewBg": "#263442"
     },
     {
       "id": "divider-24",
@@ -1737,9 +1806,12 @@
       "released": "2026-12-13",
       "ai": true,
       "mime": "image/png",
-      "size": 2273,
-      "md5": "0ead0ed5be90ef7c95e2b3abf731348e",
-      "dat": "assets-divider.dat"
+      "size": 23928,
+      "md5": "23838081168f4d71029ebb26458a1c96",
+      "dat": "assets-divider.dat",
+      "w": 1400,
+      "h": 520,
+      "previewBg": "#263442"
     }
   ]
 }
