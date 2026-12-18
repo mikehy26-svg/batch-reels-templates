@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "version": "2026.12.18-1",
+  "version": "2026.12.18-2",
   "updated": "2026-12-18",
   "encoding": "each dat = base64( XOR-0x5A( UTF-8 JSON ) ), same as templates.dat; asset.data = base64 PNG",
   "parts": [
@@ -1833,7 +1833,12 @@
       "w": 801,
       "h": 212,
       "kind": "garland",
-      "dat": "assets-garland.dat"
+      "dat": "assets-garland.dat",
+      "placement": {
+        "x": 30,
+        "y": 24,
+        "w": 1020
+      }
     },
     {
       "id": "garland-string-02",
@@ -1850,7 +1855,12 @@
       "w": 852,
       "h": 200,
       "kind": "garland",
-      "dat": "assets-garland.dat"
+      "dat": "assets-garland.dat",
+      "placement": {
+        "x": 30,
+        "y": 24,
+        "w": 1020
+      }
     },
     {
       "id": "garland-string-03",
@@ -1867,7 +1877,12 @@
       "w": 851,
       "h": 194,
       "kind": "garland",
-      "dat": "assets-garland.dat"
+      "dat": "assets-garland.dat",
+      "placement": {
+        "x": 30,
+        "y": 24,
+        "w": 1020
+      }
     },
     {
       "id": "garland-string-04",
@@ -1884,7 +1899,12 @@
       "w": 851,
       "h": 197,
       "kind": "garland",
-      "dat": "assets-garland.dat"
+      "dat": "assets-garland.dat",
+      "placement": {
+        "x": 30,
+        "y": 24,
+        "w": 1020
+      }
     },
     {
       "id": "garland-string-05",
@@ -1901,7 +1921,12 @@
       "w": 851,
       "h": 186,
       "kind": "garland",
-      "dat": "assets-garland.dat"
+      "dat": "assets-garland.dat",
+      "placement": {
+        "x": 30,
+        "y": 24,
+        "w": 1020
+      }
     },
     {
       "id": "garland-string-06",
@@ -1918,7 +1943,12 @@
       "w": 852,
       "h": 192,
       "kind": "garland",
-      "dat": "assets-garland.dat"
+      "dat": "assets-garland.dat",
+      "placement": {
+        "x": 30,
+        "y": 24,
+        "w": 1020
+      }
     },
     {
       "id": "garland-string-07",
@@ -1935,7 +1965,12 @@
       "w": 852,
       "h": 185,
       "kind": "garland",
-      "dat": "assets-garland.dat"
+      "dat": "assets-garland.dat",
+      "placement": {
+        "x": 30,
+        "y": 24,
+        "w": 1020
+      }
     },
     {
       "id": "garland-string-08",
@@ -1952,7 +1987,12 @@
       "w": 852,
       "h": 195,
       "kind": "garland",
-      "dat": "assets-garland.dat"
+      "dat": "assets-garland.dat",
+      "placement": {
+        "x": 30,
+        "y": 24,
+        "w": 1020
+      }
     },
     {
       "id": "garland-string-09",
@@ -1969,7 +2009,12 @@
       "w": 851,
       "h": 187,
       "kind": "garland",
-      "dat": "assets-garland.dat"
+      "dat": "assets-garland.dat",
+      "placement": {
+        "x": 30,
+        "y": 24,
+        "w": 1020
+      }
     },
     {
       "id": "garland-string-10",
@@ -1986,7 +2031,12 @@
       "w": 852,
       "h": 186,
       "kind": "garland",
-      "dat": "assets-garland.dat"
+      "dat": "assets-garland.dat",
+      "placement": {
+        "x": 30,
+        "y": 24,
+        "w": 1020
+      }
     },
     {
       "id": "garland-string-11",
@@ -2003,7 +2053,12 @@
       "w": 852,
       "h": 187,
       "kind": "garland",
-      "dat": "assets-garland.dat"
+      "dat": "assets-garland.dat",
+      "placement": {
+        "x": 30,
+        "y": 24,
+        "w": 1020
+      }
     },
     {
       "id": "garland-string-12",
@@ -2020,7 +2075,12 @@
       "w": 852,
       "h": 175,
       "kind": "garland",
-      "dat": "assets-garland.dat"
+      "dat": "assets-garland.dat",
+      "placement": {
+        "x": 30,
+        "y": 24,
+        "w": 1020
+      }
     }
   ]
 }
